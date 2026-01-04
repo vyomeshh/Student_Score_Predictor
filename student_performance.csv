@@ -1,0 +1,201 @@
+id,student_name,student_email,student_age,gender_sex,address_type,family_size_bin,parent_status,mother_edu,father_edu,mother_job,father_job,internet_access,Unnamed: 12,grade_term_1,grade_term_2,failures_term 1&2,Attandance,Weekly_study_time,paid_tutoring,wants_higher_ed,teacher_clarity,teacher_approachability,sleep_hours_wd,sleep_quality,alcohol_consumer,commute_time,commute_mode,relation_status,relation_qual,recent_breakup,peer_impact
+1,Yash Garg,yash.garg61@univ.edu,21,M,Urban,>3,Together,3,3,at_home,civil,1,,6.91,6.81,1,75,1,1,1,3,3,7,10,0,30,"2,3,4-wheeler",Committed,6,0,3
+2,Yash Khan,yash.khan82@student.in,21,M,Urban,Less than or equal to 3,Together,3,2,at_home,other,1,,6.48,5.57,3,83,1,0,1,3,3,8,10,0,30,"2,3,4-wheeler",Single,0,0,4
+3,Simran Verma,simran.verma15@college.in,21,F,Urban,Less than or equal to 3,Together,1,4,at_home,teacher,1,,6.79,6.79,1,83,2,0,1,3,4,6,8,0,30,Walk,Single,2,0,3
+4,Mohit Patel,mohit.patel79@college.in,21,M,Rural,>3,Together,2,3,at_home,other,1,,7.17,6.97,0,85,3,0,1,5,3,9,10,0,1,"2,3,4-wheeler",Single,3,0,4
+5,Yash Verma,yash.verma65@college.in,20,M,Rural,>3,Together,2,0,at_home,other,1,,8.29,8.15,1,100,3,0,0,3,3,7,10,0,60,"2,3,4-wheeler",Single,3,0,3
+6,Mohit Reddy,mohit.reddy50@univ.edu,22,M,Urban,>3,Together,3,3,at_home,other,1,,5.6,5.38,1,78,3,0,1,2,3,7,10,0,2,"2,3,4-wheeler",Single,0,0,3
+7,Kunal Khan,kunal.khan66@student.in,20,M,Urban,>3,Together,1,3,at_home,other,1,,7.22,7.45,1,87,2,1,1,3,3,6,8,1,20,"2,3,4-wheeler",Single,3,0,3
+8,Rahul Khan,rahul.khan19@college.in,21,M,Rural,>3,Together,0,3,at_home,other,1,,7.06,7.27,2,85,2,0,0,1,0,8,10,0,1,Public Transport,Single,2,0,3
+9,Sandeep Pandey,sandeep.pandey92@college.in,20,M,Rural,>3,Apart,2,3,at_home,other,1,,4.9,5.12,1,73,2,0,1,0,3,6,10,0,30,"2,3,4-wheeler",Committed,2,1,4
+10,Rahul Khan,rahul.khan96@college.in,21,M,Urban,Less than or equal to 3,Together,3,3,at_home,other,1,,6.51,6.67,0,81,1,0,1,3,1,6,10,0,40,"2,3,4-wheeler",Single,2,0,5
+11,Saurabh Jha,saurabh.jha76@student.in,22,M,Urban,>3,Together,0,4,at_home,other,1,,6.71,7.15,0,87,3,0,1,4,3,6,9,0,20,Public Transport,Committed,7,0,3
+12,Nikhil Garg,nikhil.garg67@univ.edu,21,M,Urban,>3,Together,4,3,teacher,other,1,,8.65,8.5,0,98,1,1,1,3,3,8,10,0,10,Public Transport,Casual,2,1,3
+13,Mohit Pandey,mohit.pandey46@univ.edu,21,M,Rural,>3,Together,2,3,at_home,other,1,,7.24,6.76,0,81,2,1,1,3,4,7,10,0,35,Walk,Committed,8,0,3
+14,Sandeep Jha,sandeep.jha61@college.in,20,M,Urban,Less than or equal to 3,Apart,1,3,teacher,health,1,,5.22,4.87,0,74,1,0,1,3,1,4,8,0,3,"2,3,4-wheeler",Single,3,0,3
+15,Saurabh Reddy,saurabh.reddy21@college.in,21,M,Urban,>3,Together,1,2,at_home,other,1,,7.54,7.68,1,89,1,0,1,3,2,6,10,0,90,Public Transport,Single,1,0,3
+16,Piyush Verma,piyush.verma69@univ.edu,16,M,Urban,>3,Together,1,4,at_home,other,1,,6.26,6.07,1,78,3,0,1,3,3,6,9,0,60,Walk,Single,3,0,3
+17,Kunal Jha,kunal.jha26@univ.edu,22,M,Urban,>3,Together,3,2,at_home,teacher,1,,5.83,5.98,0,83,2,0,1,3,2,6,5,0,60,"2,3,4-wheeler",Single,3,0,4
+18,Arjun Gupta,arjun.gupta20@univ.edu,20,M,Urban,>3,Together,1,4,at_home,civil,1,,6.8,6.75,1,84,2,0,1,3,3,7,10,0,2,"2,3,4-wheeler",Single,3,0,3
+19,Riya Verma,riya.verma39@college.in,21,F,Urban,>3,Together,2,2,at_home,other,1,,8.58,8.5,0,89,1,0,1,3,3,8,10,0,50,Public Transport,Single,3,0,5
+20,Saurabh Gupta,saurabh.gupta18@univ.edu,22,M,Urban,>3,Together,2,4,at_home,other,1,,5.09,5.41,1,80,2,0,1,3,3,7,10,0,10,Public Transport,Single,0,0,3
+21,Nikhil Chaudhary,nikhil.chaudhary51@univ.edu,22,M,Rural,>3,Apart,3,2,at_home,other,1,,6.95,6.59,0,99,4,0,1,3,5,7,9,0,40,Public Transport,Single,3,0,3
+22,Sandeep Verma,sandeep.verma11@student.in,21,M,Urban,>3,Together,3,4,at_home,other,1,,4.14,4.58,2,76,1,0,1,3,3,5,7,0,50,Public Transport,Single,1,0,3
+23,Sandeep Das,sandeep.das54@student.in,16,M,Urban,>3,Together,1,3,at_home,other,1,,6.15,6.54,0,74,2,0,1,3,3,6,9,0,10,Public Transport,Single,2,0,3
+24,Nikhil Nair,nikhil.nair56@student.in,24,M,Urban,>3,Together,2,3,at_home,other,1,,7.1,7.38,0,92,1,0,1,3,3,7,9,0,150,Public Transport,Single,2,0,5
+25,Neha Singh,neha.singh52@univ.edu,20,F,Urban,Less than or equal to 3,Together,2,2,at_home,other,1,,6.82,6.52,2,85,3,1,1,3,3,7,10,0,60,"2,3,4-wheeler",Single,0,0,5
+26,Vivek Chaudhary,vivek.chaudhary79@college.in,20,M,Rural,>3,Together,2,2,at_home,other,1,,4.21,4.28,2,62,2,1,1,3,3,4,7,0,1,"2,3,4-wheeler",Single,3,0,3
+27,Sandeep Nair,sandeep.nair56@college.in,20,M,Urban,>3,Together,2,3,at_home,other,1,,4.64,4.2,1,79,3,1,1,5,3,5,10,0,35,Public Transport,Single,1,0,4
+28,Nikhil Sharma,nikhil.sharma59@student.in,20,M,Rural,Less than or equal to 3,Together,3,2,at_home,other,1,,7.02,7.46,1,79,4,1,1,3,5,7,10,0,30,"2,3,4-wheeler",Single,2,0,5
+29,Harsh Garg,harsh.garg86@student.in,20,M,Rural,Less than or equal to 3,Together,3,2,at_home,other,1,,6.15,6.19,1,83,2,1,1,4,3,7,8,0,20,Public Transport,Committed,5,0,3
+30,Sakshi Reddy,sakshi.reddy47@college.in,22,F,Urban,>3,Together,1,3,at_home,other,1,,6.23,6.75,1,83,2,0,1,1,3,5,8,0,10,"2,3,4-wheeler",Single,3,0,3
+31,Vivek Chaudhary,vivek.chaudhary94@college.in,20,M,Urban,>3,Together,2,3,at_home,other,1,,10.0,10.0,1,100,3,0,1,3,3,8,10,0,120,"2,3,4-wheeler",Single,0,0,4
+32,Vivek Yadav,vivek.yadav10@college.in,21,M,Urban,>3,Together,1,3,at_home,other,1,,5.79,5.77,2,86,1,1,1,3,3,8,10,0,150,Walk,Single,3,0,4
+33,Simran Gupta,simran.gupta79@college.in,20,F,Urban,Less than or equal to 3,Together,2,4,at_home,health,1,,3.51,3.37,1,60,2,1,1,5,2,5,6,0,40,"2,3,4-wheeler",Single,0,0,4
+34,Manish Sharma,manish.sharma13@univ.edu,20,M,Urban,Less than or equal to 3,Together,3,3,at_home,other,1,,7.12,7.24,0,82,1,0,1,3,3,7,10,0,60,Public Transport,Committed,1,1,3
+35,Mohit Das,mohit.das24@college.in,20,M,Urban,>3,Together,3,2,at_home,other,1,,5.68,5.5,0,86,1,1,0,1,3,5,10,0,150,"2,3,4-wheeler",Single,0,0,3
+36,Simran Reddy,simran.reddy42@student.in,20,F,Urban,>3,Together,2,2,at_home,other,1,,10.0,10.0,0,96,2,0,1,2,3,7,10,1,120,"2,3,4-wheeler",Single,0,0,4
+37,Sandeep Garg,sandeep.garg65@univ.edu,18,M,Urban,>3,Together,2,2,at_home,other,1,,7.38,7.22,1,91,4,1,1,3,3,8,10,1,20,Public Transport,Single,3,0,5
+38,Arjun Sharma,arjun.sharma19@college.in,20,M,Rural,>3,Together,1,3,at_home,teacher,1,,7.07,7.04,2,88,3,1,1,3,3,6,8,0,1,"2,3,4-wheeler",Single,0,0,3
+39,Amit Yadav,amit.yadav72@college.in,20,M,Urban,>3,Together,2,2,other,other,1,,8.11,7.97,0,96,2,0,1,3,4,5,9,0,50,Public Transport,Single,3,0,2
+40,Sandeep Das,sandeep.das13@univ.edu,21,M,Rural,>3,Together,2,3,at_home,other,1,,5.73,5.51,0,81,2,0,0,3,2,4,6,0,1,Walk,Single,0,0,3
+41,Aisha Verma,aisha.verma43@student.in,20,F,Urban,>3,Together,3,2,teacher,other,1,,6.89,7.33,2,83,1,1,1,4,3,7,7,0,30,"2,3,4-wheeler",Single,2,0,3
+42,Vivek Sharma,vivek.sharma64@univ.edu,21,M,Rural,>3,Together,2,0,at_home,other,1,,9.24,9.33,0,100,4,0,1,3,3,7,10,0,1,Walk,Single,3,0,3
+43,Riya Mishra,riya.mishra82@student.in,20,F,Rural,Less than or equal to 3,Together,3,2,at_home,other,1,,1.01,0.9,3,48,4,1,0,3,3,5,7,1,120,Public Transport,Single,1,0,4
+44,Kunal Jha,kunal.jha40@college.in,21,M,Rural,>3,Together,2,2,at_home,other,1,,10.0,10.0,0,93,2,0,1,3,4,6,7,0,30,Public Transport,Single,3,0,3
+45,Harsh Jha,harsh.jha14@student.in,22,M,Urban,>3,Together,2,2,at_home,other,1,,5.4,5.65,3,77,3,1,1,3,3,6,8,1,120,Public Transport,Single,1,0,3
+46,Neha Verma,neha.verma72@student.in,21,F,Urban,>3,Apart,3,0,at_home,other,1,,9.09,8.89,0,93,2,0,1,3,3,8,10,0,2,Public Transport,Single,1,0,3
+47,Yash Nair,yash.nair38@univ.edu,21,M,Urban,Less than or equal to 3,Apart,1,3,at_home,other,1,,7.98,8.08,0,83,2,0,1,3,5,6,10,0,20,Public Transport,Single,2,0,1
+48,Saurabh Chaudhary,saurabh.chaudhary19@univ.edu,20,M,Urban,>3,Together,2,3,at_home,civil,1,,4.77,4.9,3,65,2,0,1,3,3,6,8,0,60,Public Transport,Single,3,0,3
+49,Aditya Das,aditya.das72@student.in,22,M,Urban,>3,Together,3,3,teacher,other,1,,7.93,7.7,1,87,3,0,1,3,3,7,10,0,30,Public Transport,Single,0,0,5
+50,Aditya Garg,aditya.garg51@student.in,21,M,Urban,>3,Together,2,3,at_home,other,1,,9.38,9.24,0,100,2,0,1,3,5,8,10,0,40,Public Transport,Single,3,0,5
+51,Mohit Chaudhary,mohit.chaudhary66@student.in,21,M,Urban,>3,Together,2,2,at_home,other,1,,5.82,5.8,2,78,1,0,1,3,3,5,6,0,2,Walk,Single,0,0,3
+52,Rahul Yadav,rahul.yadav33@college.in,20,M,Urban,Less than or equal to 3,Together,1,2,at_home,other,1,,6.94,7.01,3,88,2,0,1,3,5,7,10,0,40,"2,3,4-wheeler",Single,1,0,5
+53,Amit Garg,amit.garg56@univ.edu,22,M,Urban,>3,Together,2,2,at_home,civil,1,,5.85,5.87,0,82,3,0,1,3,3,7,10,0,90,Public Transport,Committed,6,0,3
+54,Priya Verma,priya.verma36@univ.edu,22,F,Rural,Less than or equal to 3,Together,4,4,at_home,other,1,,7.2,7.4,0,89,2,0,0,3,3,6,9,0,10,Public Transport,Single,0,0,3
+55,Sandeep Singh,sandeep.singh97@student.in,20,M,Urban,>3,Together,3,4,at_home,other,1,,5.46,5.78,1,56,3,0,1,3,2,4,7,0,25,Public Transport,Single,3,0,3
+56,Manish Sharma,manish.sharma65@univ.edu,19,M,Rural,>3,Together,2,3,at_home,other,1,,7.68,7.53,1,84,1,1,1,3,3,6,10,0,30,Public Transport,Single,0,0,4
+57,Mohit Verma,mohit.verma25@student.in,16,M,Urban,Less than or equal to 3,Together,0,3,at_home,other,1,,7.06,7.08,0,91,2,0,1,3,3,5,10,0,1,Public Transport,Single,1,0,3
+58,Rohit Garg,rohit.garg30@univ.edu,21,M,Urban,>3,Together,2,3,at_home,other,1,,6.27,6.75,0,81,3,0,1,3,1,7,10,1,30,"2,3,4-wheeler",Committed,8,1,3
+59,Sandeep Chaudhary,sandeep.chaudhary33@student.in,23,M,Urban,>3,Together,2,2,at_home,civil,1,,6.67,6.51,0,83,2,0,0,3,2,6,9,0,2,Public Transport,Single,1,0,3
+60,Simran Mishra,simran.mishra14@univ.edu,23,F,Urban,>3,Together,3,4,at_home,other,1,,6.02,5.1,1,80,1,1,1,3,3,6,10,0,150,"2,3,4-wheeler",Single,1,0,3
+61,Arjun Verma,arjun.verma19@college.in,21,M,Urban,>3,Together,4,4,at_home,other,1,,10.0,9.86,0,100,1,0,1,3,3,6,10,0,2,Public Transport,Single,3,0,3
+62,Amit Khan,amit.khan14@student.in,22,M,Urban,>3,Together,2,3,at_home,civil,1,,8.32,7.85,1,89,1,0,0,3,3,7,10,0,40,Public Transport,Single,0,0,3
+63,Harsh Patel,harsh.patel97@student.in,20,M,Rural,>3,Apart,1,3,at_home,other,1,,5.02,4.79,0,76,4,1,1,3,3,5,10,0,40,"2,3,4-wheeler",Single,0,0,3
+64,Saurabh Mishra,saurabh.mishra43@univ.edu,21,M,Urban,>3,Together,2,3,at_home,other,1,,9.84,9.68,0,100,1,0,1,3,5,9,10,0,30,"2,3,4-wheeler",Single,2,0,5
+65,Amit Sharma,amit.sharma91@student.in,20,M,Urban,>3,Together,3,2,other,other,1,,7.51,7.52,2,82,2,0,0,1,3,6,9,0,20,Walk,Committed,0,0,3
+66,Amit Jha,amit.jha20@univ.edu,20,M,Urban,>3,Apart,1,2,at_home,other,1,,8.11,7.63,2,89,3,0,1,3,3,6,8,0,50,"2,3,4-wheeler",Single,0,0,3
+67,Sandeep Verma,sandeep.verma35@college.in,20,M,Urban,>3,Together,2,2,at_home,other,1,,4.12,3.73,1,62,1,0,1,3,4,5,10,0,60,Public Transport,Single,0,0,5
+68,Arjun Mishra,arjun.mishra79@college.in,22,M,Rural,>3,Together,2,3,at_home,other,1,,8.98,8.87,0,90,1,0,0,3,3,6,10,0,2,Walk,Single,3,0,1
+69,Rahul Singh,rahul.singh53@student.in,22,M,Urban,>3,Together,0,3,teacher,other,1,,5.83,6.34,1,82,3,0,0,3,1,6,9,0,3,"2,3,4-wheeler",Single,1,0,3
+70,Arjun Patel,arjun.patel79@college.in,22,M,Urban,Less than or equal to 3,Together,1,3,teacher,teacher,1,,7.14,6.99,0,82,4,0,1,2,3,7,10,1,2,Public Transport,Single,1,0,3
+71,Shruti Patel,shruti.patel10@univ.edu,20,F,Urban,>3,Together,2,3,at_home,other,1,,6.84,6.72,1,85,2,0,1,3,3,6,9,0,30,Public Transport,Committed,8,0,5
+72,Priya Patel,priya.patel69@student.in,18,F,Rural,>3,Together,4,3,at_home,other,1,,4.65,3.76,0,80,1,1,1,3,3,5,7,0,2,Public Transport,Single,0,0,1
+73,Sakshi Pandey,sakshi.pandey83@student.in,21,F,Urban,Less than or equal to 3,Apart,3,2,at_home,teacher,1,,4.93,4.98,1,69,3,1,1,3,3,6,6,0,20,"2,3,4-wheeler",Single,2,0,3
+74,Mohit Khan,mohit.khan95@college.in,21,M,Urban,>3,Together,2,3,at_home,other,1,,5.54,6.38,1,86,1,0,1,3,3,5,9,0,10,"2,3,4-wheeler",Committed,4,0,5
+75,Aditya Garg,aditya.garg44@student.in,21,M,Urban,>3,Apart,2,2,teacher,other,1,,6.0,5.61,1,86,3,0,1,3,3,8,10,0,120,Public Transport,Single,2,0,4
+76,Piyush Khan,piyush.khan22@college.in,17,M,Urban,Less than or equal to 3,Together,2,4,at_home,health,1,,7.94,7.64,0,87,2,1,1,1,3,7,10,0,10,Public Transport,Single,1,0,5
+77,Harsh Singh,harsh.singh86@student.in,20,M,Urban,>3,Together,2,3,teacher,other,1,,7.97,8.06,0,93,3,1,0,3,3,6,6,0,30,"2,3,4-wheeler",Committed,3,0,3
+78,Kunal Chaudhary,kunal.chaudhary35@college.in,21,M,Rural,>3,Apart,3,3,at_home,other,1,,4.37,4.48,0,75,1,0,0,3,4,6,8,0,20,Public Transport,Single,3,0,3
+79,Sandeep Gupta,sandeep.gupta98@univ.edu,21,M,Urban,>3,Together,3,3,at_home,other,1,,8.49,8.73,0,100,2,0,1,3,3,7,10,0,120,Public Transport,Single,2,0,3
+80,Manish Singh,manish.singh49@univ.edu,20,M,Urban,>3,Together,2,3,teacher,other,1,,6.72,6.86,1,91,1,1,1,3,3,6,5,0,20,Public Transport,Single,0,0,1
+81,Rohit Patel,rohit.patel43@student.in,20,M,Urban,>3,Together,2,3,teacher,other,1,,5.35,5.09,0,77,1,0,1,3,5,6,9,1,5,"2,3,4-wheeler",Single,0,0,3
+82,Yash Sharma,yash.sharma24@univ.edu,20,M,Urban,>3,Together,3,3,other,other,1,,7.9,7.96,1,84,2,1,1,3,1,7,10,0,30,Walk,Single,1,0,3
+83,Arjun Nair,arjun.nair71@student.in,22,M,Urban,>3,Apart,2,0,at_home,other,1,,6.76,6.72,1,83,1,0,1,1,3,7,10,0,120,"2,3,4-wheeler",Committed,3,0,4
+84,Harsh Singh,harsh.singh22@student.in,21,M,Rural,>3,Together,0,3,at_home,other,1,,4.8,4.62,1,72,1,0,1,3,1,6,10,0,1,Public Transport,Single,1,0,3
+85,Saurabh Garg,saurabh.garg93@college.in,19,M,Urban,>3,Apart,3,3,teacher,other,1,,10.0,9.88,0,100,2,0,1,3,4,7,9,0,1,Public Transport,Single,0,0,3
+86,Vivek Gupta,vivek.gupta16@univ.edu,21,M,Urban,>3,Together,2,2,at_home,civil,1,,7.18,7.68,0,90,3,0,1,3,3,5,7,0,120,Public Transport,Single,0,0,4
+87,Kunal Gupta,kunal.gupta80@student.in,21,M,Urban,>3,Together,3,3,at_home,other,1,,7.76,7.41,1,90,1,0,1,3,3,7,8,0,20,Public Transport,Single,0,0,3
+88,Khushi Reddy,khushi.reddy82@student.in,22,F,Urban,>3,Together,1,3,at_home,other,1,,7.85,7.77,1,82,3,0,1,1,3,7,9,0,10,"2,3,4-wheeler",Single,3,0,3
+89,Rahul Das,rahul.das31@college.in,22,M,Urban,>3,Together,3,2,at_home,other,1,,8.94,9.0,1,91,2,0,1,3,3,8,10,0,5,Walk,Single,3,0,2
+90,Manish Nair,manish.nair83@student.in,22,M,Rural,>3,Together,3,4,teacher,other,1,,5.62,5.41,1,80,1,0,1,3,3,5,6,0,3,Public Transport,Single,2,0,3
+91,Mohit Garg,mohit.garg29@college.in,21,M,Rural,>3,Together,2,4,at_home,other,1,,6.21,5.77,0,86,2,0,0,4,3,6,7,0,30,Walk,Committed,2,0,3
+92,Arjun Mishra,arjun.mishra59@univ.edu,20,M,Rural,>3,Together,2,3,at_home,other,1,,6.93,7.39,1,89,2,0,0,5,3,6,10,0,3,"2,3,4-wheeler",Single,1,0,1
+93,Arjun Singh,arjun.singh12@college.in,21,M,Urban,>3,Apart,1,2,at_home,other,1,,5.65,5.14,0,83,2,1,1,3,3,6,9,0,20,Public Transport,Committed,1,0,1
+94,Kunal Reddy,kunal.reddy85@college.in,22,M,Rural,>3,Together,2,3,teacher,other,1,,4.55,4.73,0,72,1,1,0,3,3,5,6,0,60,"2,3,4-wheeler",Single,1,0,1
+95,Yash Sharma,yash.sharma39@univ.edu,20,M,Urban,Less than or equal to 3,Together,0,2,other,other,1,,4.91,4.69,0,80,2,1,1,3,4,6,8,0,40,Public Transport,Single,1,0,3
+96,Vivek Verma,vivek.verma57@univ.edu,22,M,Urban,>3,Together,2,3,at_home,other,1,,5.64,5.49,1,79,2,1,1,3,3,6,9,0,50,"2,3,4-wheeler",Single,3,0,3
+97,Mohit Pandey,mohit.pandey84@college.in,21,M,Urban,Less than or equal to 3,Together,3,4,at_home,other,1,,6.46,6.72,0,80,1,1,1,3,3,7,10,0,20,"2,3,4-wheeler",Single,3,0,3
+98,Harsh Garg,harsh.garg65@college.in,22,M,Urban,>3,Together,2,2,at_home,other,1,,6.77,7.17,1,83,4,1,0,2,3,5,7,0,20,"2,3,4-wheeler",Single,3,0,3
+99,Vivek Pandey,vivek.pandey78@college.in,19,M,Urban,>3,Together,2,3,other,other,1,,4.67,4.5,1,61,1,0,0,3,3,6,8,0,60,"2,3,4-wheeler",Single,3,0,1
+100,Anjali Chaudhary,anjali.chaudhary28@student.in,20,F,Urban,>3,Together,3,2,at_home,teacher,1,,6.62,6.89,0,85,4,0,1,3,3,8,10,0,1,Public Transport,Single,0,0,3
+101,Saurabh Reddy,saurabh.reddy59@college.in,21,M,Urban,>3,Together,4,3,at_home,other,1,,8.72,9.24,1,100,3,0,1,5,3,7,10,0,120,Public Transport,Single,2,0,3
+102,Nikhil Yadav,nikhil.yadav62@college.in,20,M,Urban,Less than or equal to 3,Apart,2,2,at_home,other,1,,6.39,7.12,0,83,3,0,1,3,3,6,9,0,2,"2,3,4-wheeler",Single,2,0,3
+103,Manish Chaudhary,manish.chaudhary11@college.in,22,M,Urban,>3,Together,3,3,at_home,other,1,,6.1,6.07,1,81,4,1,1,1,5,6,8,0,30,Public Transport,Single,3,0,3
+104,Nikhil Garg,nikhil.garg80@student.in,21,M,Urban,>3,Together,2,3,at_home,other,1,,8.05,8.52,0,82,2,0,1,3,4,7,10,0,15,Public Transport,Single,1,0,3
+105,Harsh Sharma,harsh.sharma43@univ.edu,19,M,Urban,>3,Together,1,2,at_home,other,1,,6.43,6.25,0,81,1,1,1,3,1,7,8,0,25,"2,3,4-wheeler",Single,3,0,1
+106,Sandeep Verma,sandeep.verma53@student.in,21,M,Urban,>3,Together,2,2,at_home,other,1,,5.84,5.55,0,86,3,1,1,5,3,6,9,0,2,"2,3,4-wheeler",Casual,4,0,1
+107,Manish Reddy,manish.reddy39@univ.edu,18,M,Rural,Less than or equal to 3,Together,2,1,at_home,other,1,,2.68,3.18,0,59,2,0,0,5,3,4,10,0,90,"2,3,4-wheeler",Single,1,0,2
+108,Rahul Mishra,rahul.mishra54@college.in,21,M,Urban,Less than or equal to 3,Together,2,3,at_home,other,1,,5.4,5.51,1,76,2,0,1,2,3,6,10,0,10,"2,3,4-wheeler",Single,0,0,4
+109,Saurabh Patel,saurabh.patel23@student.in,22,M,Urban,>3,Together,4,3,at_home,civil,1,,6.59,6.61,0,79,2,1,1,3,2,7,10,0,10,Public Transport,Single,2,0,3
+110,Manish Verma,manish.verma68@univ.edu,18,M,Urban,>3,Together,3,2,at_home,other,1,,7.04,6.77,0,86,2,0,1,3,3,6,10,0,3,"2,3,4-wheeler",Single,3,0,3
+111,Manish Patel,manish.patel43@college.in,20,M,Urban,>3,Together,3,4,at_home,other,1,,6.44,5.95,0,79,3,0,1,5,3,5,10,0,60,"2,3,4-wheeler",Single,2,0,3
+112,Manish Jha,manish.jha98@student.in,20,M,Urban,>3,Together,1,3,other,other,1,,8.78,9.0,1,97,1,0,1,3,3,8,10,0,150,Walk,Single,0,0,3
+113,Amit Pandey,amit.pandey22@college.in,20,M,Urban,>3,Together,3,2,at_home,teacher,1,,3.06,3.34,2,71,3,0,1,3,1,5,6,0,30,Public Transport,Single,1,0,1
+114,Simran Chaudhary,simran.chaudhary29@student.in,21,F,Urban,>3,Together,2,2,at_home,other,1,,4.48,4.64,0,69,2,0,0,2,3,6,10,0,30,Public Transport,Single,2,0,3
+115,Nikhil Gupta,nikhil.gupta76@univ.edu,20,M,Rural,>3,Together,1,4,at_home,other,1,,9.26,9.09,1,95,1,0,1,4,1,7,10,0,2,Public Transport,Single,0,0,4
+116,Piyush Das,piyush.das33@college.in,21,M,Rural,>3,Together,3,2,other,other,1,,4.62,3.96,1,82,1,0,1,3,3,7,8,0,20,Public Transport,Single,1,0,3
+117,Arjun Singh,arjun.singh96@student.in,21,M,Rural,>3,Together,1,4,at_home,other,1,,7.43,6.68,0,88,2,0,1,3,2,6,9,0,30,Public Transport,Single,3,0,4
+118,Manish Chaudhary,manish.chaudhary83@college.in,20,M,Urban,>3,Together,2,3,at_home,other,1,,6.69,6.83,0,86,1,0,0,2,3,7,9,0,30,Public Transport,Single,1,0,3
+119,Saurabh Garg,saurabh.garg49@univ.edu,21,M,Urban,>3,Together,3,2,at_home,other,1,,6.55,6.66,0,85,2,0,1,3,5,6,10,0,240,Walk,Single,0,0,3
+120,Piyush Nair,piyush.nair27@univ.edu,20,M,Rural,>3,Together,1,3,teacher,other,1,,4.39,4.5,2,67,2,0,1,3,1,5,10,1,4,"2,3,4-wheeler",Single,0,0,5
+121,Rahul Patel,rahul.patel24@univ.edu,20,M,Rural,>3,Together,1,4,at_home,other,1,,7.53,7.89,0,92,3,0,1,3,1,8,10,0,15,Public Transport,Single,2,0,4
+122,Piyush Sharma,piyush.sharma47@univ.edu,21,M,Urban,>3,Together,3,3,at_home,teacher,1,,9.18,9.16,1,98,4,0,1,3,3,6,9,0,240,Walk,Single,3,0,3
+123,Piyush Sharma,piyush.sharma71@univ.edu,22,M,Urban,>3,Together,2,3,at_home,other,1,,10.0,10.0,1,100,2,0,1,3,0,7,10,0,120,Walk,Committed,5,1,3
+124,Sneha Chaudhary,sneha.chaudhary11@univ.edu,21,F,Urban,>3,Together,1,3,at_home,other,1,,6.16,6.2,0,78,2,0,1,3,3,6,7,0,60,Public Transport,Single,3,0,3
+125,Sandeep Verma,sandeep.verma93@univ.edu,18,M,Urban,>3,Together,3,3,teacher,teacher,1,,6.7,6.64,0,80,2,0,0,3,2,6,10,0,120,Walk,Single,2,0,4
+126,Harsh Reddy,harsh.reddy61@univ.edu,16,M,Urban,>3,Together,2,2,at_home,other,1,,7.07,7.21,0,88,1,0,1,3,3,7,10,0,2,Public Transport,Single,2,0,2
+127,Aditya Singh,aditya.singh15@student.in,21,M,Urban,Less than or equal to 3,Together,2,2,at_home,other,1,,9.71,9.54,1,100,3,1,0,5,4,8,10,0,35,"2,3,4-wheeler",Committed,8,0,4
+128,Aditya Chaudhary,aditya.chaudhary28@student.in,20,M,Urban,>3,Together,1,3,at_home,teacher,1,,8.0,8.05,0,89,1,0,1,3,3,5,8,0,30,"2,3,4-wheeler",Committed,9,0,3
+129,Rohit Khan,rohit.khan69@student.in,21,M,Urban,>3,Together,1,1,at_home,civil,1,,8.19,8.21,0,95,1,1,1,3,4,6,7,0,60,Walk,Single,0,0,3
+130,Harsh Gupta,harsh.gupta67@student.in,18,M,Rural,>3,Apart,3,3,at_home,other,1,,7.02,6.7,2,84,2,0,1,2,5,6,8,0,40,Public Transport,Single,0,0,3
+131,Sneha Yadav,sneha.yadav28@college.in,24,F,Urban,>3,Together,1,3,at_home,other,1,,8.65,8.38,0,96,3,0,1,3,3,9,10,0,2,Walk,Single,3,0,3
+132,Vivek Verma,vivek.verma65@student.in,19,M,Urban,>3,Together,3,4,at_home,teacher,1,,4.4,4.04,0,75,1,0,1,3,3,5,10,0,30,Public Transport,Committed,8,0,3
+133,Yash Reddy,yash.reddy28@student.in,22,M,Urban,>3,Together,1,3,at_home,other,1,,3.0,3.2,0,71,4,0,0,3,3,4,8,0,2,"2,3,4-wheeler",Single,0,0,3
+134,Sakshi Yadav,sakshi.yadav26@student.in,22,F,Rural,>3,Together,3,3,at_home,other,1,,2.1,1.45,0,61,1,1,1,1,0,5,7,0,10,Public Transport,Single,1,0,1
+135,Rahul Pandey,rahul.pandey72@college.in,20,M,Urban,>3,Together,3,3,at_home,other,1,,7.21,7.21,2,84,1,0,0,3,3,6,10,0,90,"2,3,4-wheeler",Single,1,0,5
+136,Saurabh Patel,saurabh.patel64@univ.edu,20,M,Urban,>3,Together,1,2,at_home,other,1,,6.04,6.71,1,80,4,0,1,3,3,7,8,0,3,"2,3,4-wheeler",Single,0,0,3
+137,Aditya Patel,aditya.patel33@univ.edu,20,M,Urban,Less than or equal to 3,Together,3,3,teacher,other,1,,7.82,7.07,0,91,1,0,1,3,4,5,7,0,15,Public Transport,Single,3,0,1
+138,Riya Garg,riya.garg36@univ.edu,20,F,Urban,>3,Together,1,0,at_home,civil,1,,7.72,7.57,0,86,2,0,1,3,2,7,10,1,30,Walk,Single,2,0,3
+139,Arjun Chaudhary,arjun.chaudhary85@univ.edu,21,M,Urban,Less than or equal to 3,Together,2,3,at_home,other,1,,6.38,6.28,0,77,2,0,0,3,3,5,9,1,10,Public Transport,Single,2,0,3
+140,Piyush Khan,piyush.khan62@student.in,20,M,Urban,>3,Together,3,2,at_home,other,1,,6.38,6.11,2,71,1,0,0,3,2,8,9,0,10,Public Transport,Single,0,0,4
+141,Kriti Garg,kriti.garg64@college.in,20,F,Rural,>3,Together,2,2,teacher,other,1,,5.54,5.67,0,80,2,0,1,3,3,5,7,0,3,Walk,Committed,3,1,3
+142,Ananya Verma,ananya.verma87@student.in,21,F,Urban,Less than or equal to 3,Together,3,3,at_home,civil,1,,6.73,7.02,1,85,3,0,1,3,1,6,6,0,30,"2,3,4-wheeler",Single,1,0,3
+143,Tanya Singh,tanya.singh78@student.in,21,F,Rural,Less than or equal to 3,Together,3,2,at_home,other,1,,8.13,7.68,2,94,2,0,1,3,2,8,10,0,20,"2,3,4-wheeler",Single,0,0,3
+144,Kriti Chaudhary,kriti.chaudhary95@college.in,21,F,Urban,>3,Together,2,0,at_home,other,1,,5.2,5.35,3,79,4,1,1,3,5,5,6,1,15,"2,3,4-wheeler",Single,0,0,3
+145,Saurabh Gupta,saurabh.gupta42@univ.edu,21,M,Urban,>3,Together,2,3,at_home,other,1,,7.56,7.69,0,87,1,0,1,3,3,8,9,0,240,Public Transport,Single,2,0,5
+146,Yash Verma,yash.verma59@college.in,21,M,Rural,Less than or equal to 3,Together,3,3,at_home,health,1,,5.17,4.87,1,73,1,0,1,3,3,6,10,0,4,Public Transport,Committed,8,1,3
+147,Vivek Singh,vivek.singh70@college.in,21,M,Urban,Less than or equal to 3,Together,0,2,at_home,other,1,,9.94,9.77,0,100,2,0,1,3,3,6,9,0,30,Walk,Single,3,0,4
+148,Rahul Singh,rahul.singh81@student.in,16,M,Rural,>3,Apart,1,2,other,health,1,,3.51,3.42,1,65,1,0,1,3,3,4,5,0,2,"2,3,4-wheeler",Single,3,0,3
+149,Harsh Yadav,harsh.yadav96@univ.edu,20,M,Urban,>3,Together,2,3,at_home,other,1,,5.86,6.37,0,86,1,0,1,3,4,4,5,0,5,"2,3,4-wheeler",Single,2,0,3
+150,Kunal Pandey,kunal.pandey30@student.in,21,M,Urban,Less than or equal to 3,Together,2,3,at_home,other,1,,7.23,7.25,0,84,2,0,0,3,3,6,8,0,150,"2,3,4-wheeler",Single,0,0,1
+151,Piyush Reddy,piyush.reddy35@college.in,22,M,Urban,>3,Together,2,3,at_home,other,1,,7.38,7.21,0,75,4,0,1,3,3,7,8,0,30,Walk,Committed,9,0,3
+152,Sandeep Singh,sandeep.singh12@college.in,21,M,Rural,>3,Together,3,2,at_home,other,1,,9.15,9.57,0,100,1,0,1,4,3,9,10,0,60,Walk,Committed,10,0,1
+153,Aditya Gupta,aditya.gupta18@student.in,21,M,Rural,>3,Together,2,2,at_home,other,1,,7.49,7.29,1,91,2,0,1,3,3,7,10,0,60,"2,3,4-wheeler",Committed,2,1,3
+154,Mohit Chaudhary,mohit.chaudhary50@college.in,21,M,Rural,>3,Together,2,4,at_home,other,1,,5.5,5.75,1,72,4,0,1,4,3,4,5,1,30,"2,3,4-wheeler",Single,1,0,3
+155,Yash Patel,yash.patel51@student.in,24,M,Urban,>3,Apart,3,2,at_home,other,1,,8.93,9.34,1,96,2,0,1,3,3,7,8,0,20,Public Transport,Committed,1,1,3
+156,Saurabh Patel,saurabh.patel70@college.in,21,M,Urban,>3,Together,3,4,at_home,other,1,,6.36,6.23,1,90,1,0,1,3,3,6,8,0,30,Walk,Single,1,0,3
+157,Kunal Patel,kunal.patel64@student.in,22,M,Urban,Less than or equal to 3,Together,3,3,teacher,other,1,,6.76,6.93,0,82,3,0,1,3,3,6,8,1,2,Public Transport,Committed,7,1,3
+158,Amit Yadav,amit.yadav54@college.in,21,M,Urban,Less than or equal to 3,Together,3,2,at_home,other,1,,9.34,9.38,1,91,2,0,1,5,4,7,10,0,20,"2,3,4-wheeler",Single,2,0,3
+159,Mohit Sharma,mohit.sharma18@student.in,17,M,Urban,>3,Together,2,2,at_home,health,1,,7.18,7.22,1,82,2,0,1,3,3,7,10,0,30,"2,3,4-wheeler",Single,3,0,3
+160,Vivek Pandey,vivek.pandey63@student.in,19,M,Urban,>3,Together,2,2,at_home,other,1,,7.19,7.46,1,94,2,0,1,3,2,5,7,0,2,Walk,Single,2,0,3
+161,Amit Yadav,amit.yadav83@student.in,19,M,Urban,Less than or equal to 3,Together,3,3,at_home,other,1,,9.13,9.16,1,97,1,0,1,3,1,5,8,0,20,Public Transport,Single,2,0,3
+162,Vivek Pandey,vivek.pandey62@student.in,22,M,Urban,>3,Together,3,2,at_home,other,1,,10.0,9.74,2,93,3,0,1,3,3,5,4,0,120,Public Transport,Single,1,0,1
+163,Aditya Garg,aditya.garg64@student.in,20,M,Urban,>3,Together,2,3,at_home,teacher,1,,7.11,6.91,0,91,1,1,1,2,3,6,9,0,2,Walk,Committed,10,1,3
+164,Kunal Nair,kunal.nair67@student.in,16,M,Rural,>3,Together,3,2,other,other,1,,6.46,6.14,1,86,4,0,1,3,5,5,8,0,3,"2,3,4-wheeler",Single,1,0,3
+165,Sandeep Patel,sandeep.patel75@univ.edu,21,M,Urban,Less than or equal to 3,Together,3,3,teacher,other,1,,7.43,7.49,1,89,2,0,1,5,3,9,10,0,1,Public Transport,Committed,6,0,3
+166,Mohit Garg,mohit.garg42@college.in,22,M,Urban,>3,Together,3,2,other,other,1,,9.46,8.81,0,100,2,1,1,3,3,7,9,0,10,Public Transport,Single,2,0,3
+167,Pooja Garg,pooja.garg84@univ.edu,23,F,Rural,>3,Together,2,2,at_home,other,1,,6.41,6.87,1,85,3,0,0,4,3,8,8,0,1,"2,3,4-wheeler",Single,1,0,4
+168,Aditya Reddy,aditya.reddy71@college.in,21,M,Urban,>3,Together,3,2,at_home,other,1,,8.68,8.69,0,98,1,0,1,3,3,8,10,0,1,"2,3,4-wheeler",Single,1,0,3
+169,Aditya Reddy,aditya.reddy20@univ.edu,19,M,Rural,>3,Apart,2,3,at_home,other,1,,6.42,6.05,1,81,3,1,1,3,2,8,10,0,35,Walk,Single,0,0,3
+170,Rohit Reddy,rohit.reddy96@univ.edu,22,M,Rural,>3,Together,3,4,other,other,1,,4.44,4.76,2,77,2,0,1,1,2,8,10,0,30,Public Transport,Committed,0,0,3
+171,Kunal Khan,kunal.khan75@student.in,22,M,Urban,>3,Together,2,3,at_home,other,1,,5.68,5.86,1,84,2,1,0,5,1,7,10,0,120,Public Transport,Single,0,0,3
+172,Vivek Verma,vivek.verma76@college.in,20,M,Urban,Less than or equal to 3,Together,3,1,teacher,other,1,,6.75,7.14,0,82,2,0,1,2,3,6,8,0,150,Walk,Single,2,0,5
+173,Vivek Khan,vivek.khan88@college.in,21,M,Urban,>3,Apart,2,4,at_home,other,1,,7.97,8.07,0,93,3,0,1,3,3,7,10,0,10,Public Transport,Single,2,0,3
+174,Manish Sharma,manish.sharma97@college.in,21,M,Urban,>3,Together,3,4,at_home,other,1,,4.06,4.14,1,64,1,1,1,3,3,5,9,1,4,"2,3,4-wheeler",Single,2,0,5
+175,Vivek Sharma,vivek.sharma91@student.in,22,M,Urban,>3,Together,3,2,at_home,health,1,,5.56,5.42,2,77,2,0,1,3,3,6,7,0,120,"2,3,4-wheeler",Single,1,0,3
+176,Kriti Reddy,kriti.reddy95@student.in,21,F,Urban,>3,Together,3,2,at_home,other,1,,6.39,6.92,0,80,2,1,1,3,3,6,9,0,40,Public Transport,Single,1,0,5
+177,Mohit Mishra,mohit.mishra30@college.in,22,M,Urban,Less than or equal to 3,Together,4,1,at_home,other,1,,9.94,10.0,0,100,3,0,1,3,3,7,10,0,50,Public Transport,Single,3,0,3
+178,Sandeep Verma,sandeep.verma41@student.in,21,M,Urban,>3,Together,3,3,at_home,other,1,,8.01,8.16,0,84,1,0,1,5,3,6,10,0,10,Public Transport,Single,2,0,3
+179,Mohit Nair,mohit.nair74@student.in,21,M,Urban,>3,Together,2,2,other,other,1,,2.85,2.75,0,58,1,0,0,3,3,5,9,0,10,Public Transport,Single,2,0,3
+180,Aditya Reddy,aditya.reddy14@college.in,21,M,Rural,>3,Together,3,3,at_home,other,1,,5.27,5.43,1,68,1,0,1,3,3,6,6,0,10,Walk,Committed,2,1,3
+181,Yash Sharma,yash.sharma44@univ.edu,22,M,Urban,>3,Together,3,4,at_home,other,1,,7.33,7.1,1,91,1,0,1,3,3,6,10,0,90,"2,3,4-wheeler",Single,2,0,3
+182,Anjali Reddy,anjali.reddy94@student.in,20,F,Urban,>3,Together,3,3,at_home,other,1,,7.12,7.21,2,81,3,1,1,3,0,6,9,0,40,"2,3,4-wheeler",Single,0,0,3
+183,Saurabh Sharma,saurabh.sharma22@univ.edu,20,M,Urban,>3,Together,3,4,at_home,other,1,,6.86,6.49,0,84,1,0,1,3,3,6,9,0,30,Public Transport,Single,3,0,4
+184,Amit Verma,amit.verma79@student.in,22,M,Urban,Less than or equal to 3,Together,3,3,at_home,other,1,,9.15,9.01,0,92,1,0,1,3,3,9,10,1,150,"2,3,4-wheeler",Casual,7,0,1
+185,Aditya Chaudhary,aditya.chaudhary73@college.in,21,M,Urban,>3,Together,3,4,at_home,other,1,,5.87,5.77,0,85,2,0,1,2,3,4,7,0,50,"2,3,4-wheeler",Single,1,0,3
+186,Nikhil Garg,nikhil.garg41@college.in,21,M,Rural,Less than or equal to 3,Together,2,3,at_home,health,1,,8.38,8.61,0,86,3,1,1,3,3,8,10,0,30,Public Transport,Single,3,0,3
+187,Ananya Reddy,ananya.reddy50@college.in,20,F,Rural,>3,Together,3,3,at_home,teacher,1,,8.41,8.46,1,99,1,0,1,0,3,7,10,0,2,"2,3,4-wheeler",Single,1,0,4
+188,Arjun Gupta,arjun.gupta92@college.in,20,M,Urban,>3,Apart,4,2,at_home,teacher,1,,4.94,4.69,0,72,1,0,1,3,3,6,8,1,25,"2,3,4-wheeler",Single,2,0,3
+189,Mohit Reddy,mohit.reddy79@student.in,22,M,Urban,>3,Apart,3,2,at_home,other,1,,7.1,6.76,0,75,2,0,1,3,3,7,10,0,40,Public Transport,Single,3,0,3
+190,Rohit Pandey,rohit.pandey16@student.in,18,M,Urban,>3,Together,3,3,at_home,teacher,1,,6.32,5.8,0,80,3,0,0,3,3,7,10,0,2,Walk,Single,0,0,4
+191,Piyush Singh,piyush.singh62@univ.edu,20,M,Urban,>3,Together,1,3,at_home,teacher,1,,5.78,5.9,1,85,1,1,1,3,3,7,8,1,15,Public Transport,Single,3,0,3
+192,Rahul Pandey,rahul.pandey62@college.in,23,M,Urban,>3,Together,2,2,at_home,other,1,,6.61,5.84,0,96,1,0,1,3,3,6,10,1,30,"2,3,4-wheeler",Single,3,0,3
+193,Vivek Mishra,vivek.mishra93@college.in,21,M,Urban,Less than or equal to 3,Together,1,3,at_home,other,1,,5.07,5.31,2,70,1,0,0,3,3,6,8,0,30,Public Transport,Single,1,0,3
+194,Rohit Gupta,rohit.gupta44@college.in,20,M,Urban,>3,Apart,3,1,at_home,other,1,,4.39,4.82,1,77,3,1,1,5,4,6,10,1,35,"2,3,4-wheeler",Committed,7,0,3
+195,Aditya Mishra,aditya.mishra51@univ.edu,22,M,Rural,>3,Together,3,2,at_home,other,1,,4.81,4.6,1,71,2,0,0,3,3,5,9,0,90,"2,3,4-wheeler",Single,2,0,4
+196,Sandeep Mishra,sandeep.mishra62@student.in,22,M,Urban,>3,Together,3,3,at_home,teacher,1,,5.28,4.98,0,72,3,0,0,3,3,5,8,0,30,Public Transport,Single,1,0,3
+197,Manish Khan,manish.khan47@univ.edu,20,M,Rural,>3,Together,3,4,at_home,other,1,,8.35,8.06,0,98,1,0,1,3,3,7,10,0,60,Public Transport,Single,2,0,3
+198,Sandeep Verma,sandeep.verma59@college.in,21,M,Urban,>3,Together,2,4,at_home,other,1,,5.45,5.44,1,86,3,0,1,5,3,6,8,1,50,"2,3,4-wheeler",Single,2,0,3
+199,Aditya Verma,aditya.verma27@student.in,22,M,Rural,>3,Together,4,3,at_home,other,1,,6.17,6.25,0,80,4,0,0,3,4,6,10,0,1,Walk,Single,3,0,3
+200,Piyush Sharma,piyush.sharma53@college.in,17,M,Urban,>3,Together,3,3,at_home,civil,1,,5.2,5.48,2,87,2,0,1,3,3,5,6,0,4,"2,3,4-wheeler",Committed,5,1,5
